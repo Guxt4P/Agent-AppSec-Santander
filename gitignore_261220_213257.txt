@@ -1,0 +1,24 @@
+.gitignore
+Arquivos Python
+pycache/
+*.py[cod]
+*$py.class
+
+Ambientes virtuais
+venv/
+.venv/
+
+Variáveis de ambiente e arquivos secretos
+.env
+*.key
+
+Bancos de dados locais e de teste
+*.db
+*.sqlite3
+
+Configurações do editor
+.vscode/
+
+Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
