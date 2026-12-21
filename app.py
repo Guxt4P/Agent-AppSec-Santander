@@ -1,4 +1,3 @@
-app.py
 import sqlite3
 
 def fazer_login(usuario, senha):
