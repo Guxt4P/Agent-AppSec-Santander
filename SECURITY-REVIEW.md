@@ -1,5 +1,3 @@
-SECURITY-REVIEW.md
-
 Relatório de Revisão de Segurança — Gustavo Henrique Peres de Souza
 🔍 Vulnerabilidade identificada: SQL Injection no sistema de login
 • Nível de severidade: Crítico
