@@ -1,5 +1,3 @@
-README.md
-
 DIO Agent — Análise de Vulnerabilidades e Segurança Defensiva (AppSec & Blue Team)
 Projeto desenvolvido como atividade prática do Bootcamp de Cibersegurança Santander & DIO.
 A proposta consiste em aprimorar o projeto original DIO Agent, transformando-o em um assistente especializado em segurança da informação, com capacidade de identificar vulnerabilidades, avaliar riscos e apresentar recomendações para proteger sistemas e aplicações.
