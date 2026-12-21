@@ -1,5 +1,3 @@
-agent/persona.md
-
 Persona do DIO Agent
 
 Este documento define a identidade, o tom de voz e os princípios que guiam as interações do agente. As instruções operacionais detalhadas ficam em AGENTS.md.
