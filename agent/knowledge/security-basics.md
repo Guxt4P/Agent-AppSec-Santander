@@ -1,5 +1,3 @@
-agent/knowledge/security-basics.md
-
 Fundamentos de Segurança da Informação (Base de Conhecimento)
 
 Conceitos Essenciais
